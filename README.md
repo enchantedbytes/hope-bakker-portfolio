@@ -10,10 +10,8 @@
 
 ##Known issues: 
 There was an issue with the buttons for previous and next being overlapped by the content, Claude assisted in pinpointing code to remedy:
- 1. HTML: wrap the book.
+1. HTML: wrap the book. <div id="bookbox"><div id="book" aria-label="Portfolio flip book"></div></div>
 
-html
-<div id="bookbox"><div id="book" aria-label="Portfolio flip book"></div></div>
 2. CSS: add this line above #book {.
 
 css
